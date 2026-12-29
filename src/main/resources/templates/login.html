@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pl" xmlns:th="http://www.thymeleaf.org">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Logowanie – KartingRating</title>
+	<link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<main class="card">
+	<h1>KartingRating</h1>
+	<p class="message error" role="alert" th:if="${param.error}">Nieprawidłowy e-mail lub hasło.</p>
+	<p class="message" role="status" th:if="${param.logout}">Wylogowano.</p>
+	<form th:action="@{/login}" method="post">
+		<label for="username">E-mail</label>
+		<input id="username" name="username" type="text" inputmode="email" autocomplete="username" required autofocus>
+		<label for="password">Hasło</label>
+		<input id="password" name="password" type="password" autocomplete="current-password" required>
+		<button type="submit">Zaloguj się</button>
+	</form>
+</main>
+</body>
+</html>

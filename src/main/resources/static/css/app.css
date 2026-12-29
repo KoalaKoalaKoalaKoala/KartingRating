@@ -1,0 +1,8 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+body { margin: 0; padding: 1rem; }
+.card { max-width: 22rem; margin: 10vh auto 0; }
+form { display: grid; gap: .5rem; }
+input, button { font: inherit; padding: .6rem; }
+button { margin-top: .5rem; cursor: pointer; }
+.message { padding: .6rem; border: 1px solid currentColor; }
+.error { color: light-dark(#a40000, #ff9c9c); }
