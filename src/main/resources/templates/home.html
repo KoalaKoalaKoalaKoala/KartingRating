@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pl" xmlns:th="http://www.thymeleaf.org">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>KartingRating</title>
+	<link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<main class="card">
+	<h1>KartingRating</h1>
+	<p>Zalogowano jako <strong th:text="${username}">admin@example.com</strong></p>
+	<form th:action="@{/logout}" method="post">
+		<button type="submit">Wyloguj się</button>
+	</form>
+</main>
+</body>
+</html>
